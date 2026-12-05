@@ -1,0 +1,6 @@
+# Keep GitHub's language bar about the real app code
+docs/** linguist-documentation
+docs/explore/** linguist-generated
+tokens/contrast-report.json linguist-generated
+src/styles/tokens.css linguist-generated
+package-lock.json linguist-generated
