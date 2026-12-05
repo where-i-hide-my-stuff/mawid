@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A · Clear Sky</title>
+<style>
+:root{--bg:#F2F8FD;--ink:#0D2B40;--mut:#46657A;--acc:#1260B0;--line:#C9DDEC;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 ui-rounded,"Segoe UI",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 40px}
+.logo{font-weight:800;font-size:24px;letter-spacing:-.01em}.logo i{color:var(--acc);font-style:normal}
+.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;border:2px solid var(--line);font-weight:700;margin-inline-start:8px;color:var(--ink);background:#fff}
+main{width:100%;max-width:1120px;margin:0 auto;padding:0 40px;flex:1;display:flex;flex-direction:column;justify-content:center}
+h1{font-size:60px;line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}.sub{color:var(--mut);margin:0 0 20px}
+.card{background:var(--card);border-radius:28px;padding:40px;box-shadow:0 1px 0 var(--line),0 18px 40px -24px #1260B055;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:28px}
+.step b{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mut);margin-bottom:12px}.step b span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:16px 22px;border-radius:16px;background:var(--bg);border:2px solid transparent;font-weight:600}
+.chip.on{border-color:var(--acc);background:#E3F0FB;color:#0B4A8A}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.day{padding:18px 12px;border-radius:16px;background:var(--bg);text-align:center;font-weight:600}.day.on{background:var(--acc);color:#fff}
+.field{height:52px;border-radius:14px;border:2px solid var(--line);margin-bottom:10px;padding:12px 14px;color:var(--mut)}
+.go{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:16px;background:var(--acc);color:#fff;font-weight:800;font-size:19px}
+.note{max-width:1120px;margin:18px auto;padding:0 40px;color:var(--mut);font-size:15px}
+@media(max-width:800px){.card{grid-template-columns:1fr}header,main,.note{padding-inline:18px}h1{font-size:34px}}
+</style></head><body>
+<header><div class="logo">Maw<i>i</i>d</div><nav><span class="pill">Call</span><span class="pill">WhatsApp</span></nav></header>
+<main><h1>See a doctor this week.</h1><p class="sub">Tell us what you need. Our team will contact you to confirm.</p>
+<section class="card" aria-label="Request an appointment">
+<div class="step"><b><span>1</span>What do you need?</b><div class="chips"><span class="chip on">General doctor</span><span class="chip">Pediatrics</span><span class="chip">Dermatology</span><span class="chip">Cardiology</span><span class="chip">Not sure</span></div></div>
+<div class="step"><b><span>2</span>When suits you?</b><div class="days"><span class="day">Mon</span><span class="day on">Tue</span><span class="day">Wed</span><span class="day">Thu</span><span class="day">Fri</span><span class="day">Sat</span></div></div>
+<div class="step"><b><span>3</span>How do we reach you?</b><div class="field">Your name</div><div class="field">Phone number</div><div class="go">Request appointment</div></div>
+</section></main>
+<p class="note">DEMO CONTENT. "Mawid" is a placeholder name; contact numbers are not set. Submitting is a mock and sends nothing.</p>
+</body></html>

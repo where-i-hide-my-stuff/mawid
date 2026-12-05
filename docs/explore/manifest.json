@@ -1,0 +1,26 @@
+{
+  "lang": "en",
+  "round": "01",
+  "candidates": [
+    {"source": "a-sky.html", "name": "A · Clear Sky (fresh and clean)",
+     "concept": "Booking as easy as one tap: the first screen is the booking form itself, in three calm steps.",
+     "typography": "Rounded humanist sans, 800 weight headlines; final build self-hosts Figtree (open license). Preview uses system fallback.",
+     "palette": ["#F2F8FD","#0D2B40","#1260B0","#E3F0FB","#C9DDEC"],
+     "traits": ["Interface-is-the-screen skeleton", "3-step card, big chips", "Sky-blue family", "Memory: the step dots fill in as you go"]},
+    {"source": "b-cream.html", "name": "B · Say It Plainly (warm and cozy)",
+     "concept": "Talk like a neighbor: the form is a sentence you finish, in a human voice.",
+     "typography": "Large serif body for the sentence (Georgia here; final: Fraunces), friendly sans for actions.",
+     "palette": ["#FBF3E6","#34311F","#B94A28","#5C6B3A","#E6D5BA"],
+     "traits": ["Full-bleed text skeleton", "Fill-in-the-blank booking sentence", "Cream, terracotta, olive", "Memory: blanks become choices, then the button answers"]},
+    {"source": "c-mint.html", "name": "C · Quiet Hours (elegant and calm)",
+     "concept": "Time is the calm part: one giant quiet headline over a day-and-time track you can scan at a glance.",
+     "typography": "Light high-contrast serif display at 168px; clean sans for times. Preview uses Georgia and Segoe-class fallbacks.",
+     "palette": ["#EAF4EE","#0F3A30","#0B5B49","#3F6559","#BBD7C9"],
+     "traits": ["Full-width stacked skeleton", "Day and time track", "Mint and deep forest", "Memory: a soft arc that follows the chosen time"]},
+    {"source": "d-bold.html", "name": "D · Pick Your Way (bold and modern)",
+     "concept": "Meet people the way they prefer: three huge ways in (request, call, WhatsApp), no scrolling to decide.",
+     "typography": "Heavy grotesk headlines (Arial Black class; final: an open-license heavy grotesk), clean sans for labels.",
+     "palette": ["#FFFFFF","#0B0B0F","#FFD60A","#FF4B2B","#F1F1F3"],
+     "traits": ["Grid-collage skeleton", "Channel tiles as the main choice", "Ink, lemon, vermilion on white", "Memory: tiles press with a springy squash"]}
+  ]
+}

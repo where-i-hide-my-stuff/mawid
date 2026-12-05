@@ -7,3 +7,9 @@
 | 1 | web_search | tool | used | 2 searches (Zocdoc, Doctolib); sources listed in UX_RESEARCH.md | Benchmarks, form-length and step-count decisions |
 | 1 | UI/UX Pro Max, Impeccable, Playwright | skill | skipped | not opened this phase | none |
 | 1 | Taste Skill, searchfit-seo, 21st.dev, Motion Primitives, React Bits, Security review, Vitest, oil-tone | n/a | not available | not in the skills list | none |
+| 2 | oil-ui (page-type and persuasion skeleton rules) | skill | used | read SKILL.md, task-explore, style-explorer, design-direction, direction-persuasion; docs/INFORMATION_ARCHITECTURE.md | Chose first-screen skeletons before copy |
+| 3 | oil-ui build_explorer.py | skill script | used | explore/style-explorer.html (4 candidates, manifest.json) | Side-by-side comparison page |
+| 3 | headless Chromium via npm (playwright-core + @sparticuz/chromium) in sandbox | tool | used | explore/shots/*.png, 8 screenshots, no horizontal overflow at 390px | Real desktop and phone screenshots instead of "not verified" |
+| 3 | contrast script (WCAG formula, Python) | tool | used | ratios in DIRECTIONS.md | Fixed one low-contrast state |
+| 3 | UI/UX Pro Max, Impeccable, make-interfaces-feel-better, design, brand | skill | skipped | not opened this phase | none |
+| 3 | oil-ui image helper / credits, update check | n/a | skipped on purpose | SPEC: no paid or credit features, no update checks | none |
