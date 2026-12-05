@@ -13,3 +13,7 @@
 | 3 | contrast script (WCAG formula, Python) | tool | used | ratios in DIRECTIONS.md | Fixed one low-contrast state |
 | 3 | UI/UX Pro Max, Impeccable, make-interfaces-feel-better, design, brand | skill | skipped | not opened this phase | none |
 | 3 | oil-ui image helper / credits, update check | n/a | skipped on purpose | SPEC: no paid or credit features, no update checks | none |
+| 4 | design-system (three-layer tokens idea) | skill | skipped | SKILL.md not opened; tokens designed directly in tokens/build-tokens.mjs | none |
+| 4 | contrast script (WCAG) over 32 combos | tool | used | tokens/contrast-report.json: 352 checks, 0 failures after fix | Tuned muted text against both bg and surface |
+| 4 | headless Chromium + Vite preview | tool | used | docs/design-system-shots/*.png; no console errors; no sideways scroll at 390px | Found and fixed pill-radius leak, short-hex NaN, stale-token timing |
+| 4 | shadcn/ui, Watermelon, Kokonut | n/a | skipped | components hand-written on tokens for now | none |
