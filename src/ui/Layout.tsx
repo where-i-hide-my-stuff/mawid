@@ -19,14 +19,14 @@ export function Layout() {
           <nav aria-label="Main"><ul className="nav">
             {([['/', n.home], ['/doctors', n.doctors], ['/book', n.book], ['/contact', n.contact]] as const).map(([to, l]) => <li key={to}><NavLink to={to} end={to === '/'}>{l}</NavLink></li>)}
           </ul></nav>
-          <div className="bar-actions"><ContactButton kind="call" /><ContactButton kind="whatsapp" /></div>
+          <div className="bar-actions"><ContactButton /></div>
         </div>
         <details className="style-panel wrap"><summary>{n.style}: mood, color, light or dark</summary><ThemeSwitcher /></details>
       </header>
       <main id="main" ref={main} tabIndex={-1} className="main"><Outlet /></main>
       <footer className="wrap foot"><ContactNote /><p className="demo">{copy.footer}</p></footer>
       <div className="mobile-bar" role="region" aria-label="Quick actions">
-        <ContactButton kind="call" block /><ContactButton kind="whatsapp" block /><Link className="btn block" to="/book">{copy.actions.request}</Link>
+        <ContactButton block /><Link className="btn block" to="/book">{copy.actions.request}</Link>
       </div>
     </>
   );

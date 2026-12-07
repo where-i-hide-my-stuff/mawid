@@ -30,7 +30,7 @@ export function Home() {
         <div className="grid3">{doctors.slice(0, 3).map(d => (
           <article key={d.id} className="card lift"><Avatar name={d.name} /><h3>{d.name}</h3><p className="muted">{specialties.find(s => s.id === d.specialtyId)?.name}</p><p className="demo">{d.availability}</p></article>))}</div>
         <p><Link to="/doctors" className="btn secondary">{h.allDoctors}</Link></p></section>
-      <section className="wrap block help"><h2>{h.helpTitle}</h2><p className="muted">{h.helpText}</p><div className="row"><ContactButton kind="call" variant="primary" /><ContactButton kind="whatsapp" /></div></section>
+      <section className="wrap block help"><h2>{h.helpTitle}</h2><p className="muted">{h.helpText}</p><div className="row"><ContactButton variant="primary" /></div></section>
     </>
   );
 }

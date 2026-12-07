@@ -18,3 +18,10 @@ describe('booking validation', () => {
 describe('contrast helper', () => {
   it('black on white is 21:1 and handles short hex', () => { expect(ratio('#000000', '#ffffff')).toBeCloseTo(21, 0); expect(ratio('#000', '#fff')).toBeCloseTo(21, 0); });
 });
+import { waLink } from '../config/contact';
+describe('waLink', () => {
+  it('keeps digits only and encodes the prefilled text', () => {
+    expect(waLink('+961 70 123 456')).toBe('https://wa.me/96170123456');
+    expect(waLink('96170123456', 'Hi there\nName: A')).toBe('https://wa.me/96170123456?text=Hi%20there%0AName%3A%20A');
+  });
+});

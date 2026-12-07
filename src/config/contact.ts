@@ -1,10 +1,10 @@
 // ONE place for contact values. Leave a value undefined and its button is disabled with a demo notice.
-// Never put a made-up number here. Format examples: phone '+000 00 000 000', whatsapp '+00000000000' (digits).
-export type ContactConfig = { phone?: string; whatsapp?: string; email?: string; hoursText: string };
+// Never put a made-up number here. whatsapp: international format, digits only, e.g. '96170123456' (country code, no + or spaces).
+export type ContactConfig = { whatsapp?: string; email?: string; hoursText: string };
 export const CONTACT: ContactConfig = {
-  phone: undefined,
   whatsapp: undefined,
   email: undefined,
   hoursText: 'Demo hours: Monday to Saturday (not real opening times)',
 };
-export const waLink = (n: string) => `https://wa.me/${n.replace(/\D/g, '')}`;
+// Opening WhatsApp is NOT a sent message: the person reviews and presses send themselves.
+export const waLink = (n: string, text?: string) => `https://wa.me/${n.replace(/\D/g, '')}${text ? `?text=${encodeURIComponent(text)}` : ''}`;

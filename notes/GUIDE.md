@@ -1,6 +1,6 @@
 # Plain-words guide
 
-**Change the phone, WhatsApp or email:** open `src/config/contact.ts`, type the value between the quotes, save. WhatsApp uses digits only with the country code (no spaces). Until a value is set, its button stays greyed out with a dashed border and the footer says it is not set. Never type a made-up number.
+**Set the WhatsApp number (or email):** open `src/config/contact.ts`, type the number between the quotes, save. Use digits only with the country code and no + or spaces (example format: `96170123456`). Until it is set, the WhatsApp button stays greyed out with a dashed border and the footer says it is not set. Never type a made-up number. There is no Call button by design.
 
 **Change any text:** `src/content/copy.ts` holds every heading, button and message. Change the words between quotes. Keep messages honest: this prototype must not say anything was sent or saved.
 

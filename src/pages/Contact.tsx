@@ -9,7 +9,7 @@ export function Contact() {
   return (
     <section className="wrap block">
       <h1 className="h1s">{c.title}</h1><p className="muted">{c.lead}</p>
-      <div className="row" style={{ marginBlock: 20 }}><ContactButton kind="call" variant="primary" /><ContactButton kind="whatsapp" />
+      <div className="row" style={{ marginBlock: 20 }}><ContactButton variant="primary" />
         {CONTACT.email ? <a className="btn secondary" href={`mailto:${CONTACT.email}`}>{c.emailLabel}</a> : <button type="button" className="btn secondary" aria-disabled="true" aria-describedby="demo-contact-note" onClick={e => e.preventDefault()}>{c.emailLabel}</button>}</div>
       <p><b>{c.hoursLabel}:</b> {CONTACT.hoursText}</p>
       <div className="notice danger" role="note" style={{ marginBlock: 20 }}><b aria-hidden="true">!</b><div><b>{copy.book.urgentTitle}</b><br />{copy.book.urgentText}</div></div>

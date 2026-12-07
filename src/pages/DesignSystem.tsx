@@ -55,7 +55,7 @@ export function DesignSystem() {
 
         <section className="block" aria-labelledby="buttons"><h2 id="buttons">Buttons</h2>
           <div className="row">
-            <button className="btn">Request appointment</button><button className="btn secondary">Call us</button><button className="btn ghost">WhatsApp</button>
+            <button className="btn">Request appointment</button><button className="btn secondary">Message us</button><button className="btn ghost">WhatsApp</button>
             <button className="btn" disabled>Disabled</button><button className="btn" aria-busy="true"><span className="spin" aria-hidden="true" />Sending demo…</button>
           </div>
           <p className="demo">Missing contact values render as disabled buttons with a demo notice, never a made-up number.</p>
@@ -84,9 +84,9 @@ export function DesignSystem() {
             <div className="card"><h3 style={{ marginBlockStart: 0 }}>Dr. Demo Name</h3><p className="muted">General doctor · Languages: English (demo)</p><button className="btn">Request appointment</button></div>
             <div style={{ flex: 1, minInlineSize: 260 }}><Tabs />
               <details><summary>How does a request work?</summary><p className="muted">You send a request, our team contacts you to confirm. Nothing is booked until they do (demo text).</p></details>
-              <details><summary>Can I call instead?</summary><p className="muted">Yes. Call and WhatsApp stay visible on every screen.</p></details></div>
+              <details><summary>Can I message instead?</summary><p className="muted">Yes. WhatsApp stays visible on every screen.</p></details></div>
           </div>
-          <div className="empty" style={{ marginBlockStart: 24 }}><h3 style={{ marginBlockStart: 0 }}>No doctors match</h3><p className="muted">Try clearing the filters, or call us and we will help.</p><button className="btn secondary">Clear filters</button></div>
+          <div className="empty" style={{ marginBlockStart: 24 }}><h3 style={{ marginBlockStart: 0 }}>No doctors match</h3><p className="muted">Try clearing the filters, or message us and we will help.</p><button className="btn secondary">Clear filters</button></div>
         </section>
         <p className="demo" style={{ paddingBlockEnd: 48 }}>Not built yet in this pass: dialog, drawer, toast, table, select, checkbox, nav. They follow in the next step.</p>
       </div>

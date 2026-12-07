@@ -24,6 +24,7 @@ export function Book() {
   useEffect(() => { if (errKeys.length) summary.current?.focus(); }, [err]); // eslint-disable-line react-hooks/exhaustive-deps
   const next = () => { if (step === 4) return; const e = validate(step, d, MSG); setErr(e); if (Object.keys(e).length === 0) setStep((step + 1) as 2 | 3 | 4); };
   const specName = d.specialtyId === 'unsure' ? 'Not sure' : specialties.find(s => s.id === d.specialtyId)?.name ?? '';
+  const waText = `Hello, I would like to request an appointment.\nNeed: ${specName}\nWhen: ${d.day}, ${d.period.toLowerCase()}\nName: ${d.name}\nPhone: ${d.phone}${d.note ? `\nNote: ${d.note}` : ''}`;
   const titles = { 1: b.s1, 2: b.s2, 3: b.s3 } as const;
   return (
     <section className="wrap block book">
@@ -64,7 +65,8 @@ export function Book() {
           <h2 ref={head} tabIndex={-1} className="h2s">{b.resultTitle}</h2><p>{b.resultText}</p>
           <h3 className="h3s">{b.summary}</h3>
           <dl className="sum"><dt>Need</dt><dd>{specName}</dd><dt>When</dt><dd>{d.day}, {d.period.toLowerCase()}</dd><dt>Name</dt><dd>{d.name}</dd><dt>Phone</dt><dd>{d.phone}</dd>{d.note && <><dt>Note</dt><dd>{d.note}</dd></>}</dl>
-          <div className="row"><ContactButton kind="call" variant="primary" /><ContactButton kind="whatsapp" /><button type="button" className="btn ghost" onClick={() => { setD(emptyDraft); setErr({}); setStep(1); }}>{copy.actions.startOver}</button></div>
+          <p className="demo">{b.whatsappHint}</p>
+          <div className="row"><ContactButton variant="primary" label={copy.actions.whatsappSend} text={waText} /><button type="button" className="btn ghost" onClick={() => { setD(emptyDraft); setErr({}); setStep(1); }}>{copy.actions.startOver}</button></div>
           <p><Link to="/">{copy.nav.home}</Link></p>
         </div>)}
     </section>

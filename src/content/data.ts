@@ -20,7 +20,7 @@ export const doctors: Doctor[] = z.array(Doctor).parse([
 ]);
 export const faqs: Faq[] = z.array(Faq).parse([
   { id: 'f1', q: 'How does a request work?', a: 'You send a request with your preferred day and time. Our team contacts you to confirm. Nothing is booked until they do.' },
-  { id: 'f2', q: 'Can I call or message instead?', a: 'Yes. Call and WhatsApp stay available on every page, and our team can book for you.' },
+  { id: 'f2', q: 'Can I message you instead?', a: 'Yes. WhatsApp stays available on every page, and our team can book for you.' },
   { id: 'f3', q: 'What if I do not know which specialty I need?', a: 'Choose “Not sure” and describe how you feel in a few words. We will point you to the right doctor.' },
   { id: 'f4', q: 'Is my information kept private?', a: 'This demo does not send or store anything. On the real site, only the details you enter would be shared with the clinic.' },
   { id: 'f5', q: 'What should I do in an emergency?', a: 'Contact your local emergency services right away. This site is not for emergencies.' },

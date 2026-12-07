@@ -18,3 +18,5 @@
 | 14 | Style switcher lives in a collapsible "Style" panel in the header | Keeps the first screen action-led | Yes |
 | 15 | Moods change colour, type, shape and motion, not layout | Time; one tested layout | Per-mood layouts are a next step |
 | 16 | Hand-written components, no shadcn/Watermelon/Kokonut | Four pages needed few components; fewer dependencies | Yes |
+| 17 | Call button removed everywhere; WhatsApp is the single contact channel | Your request | Add a phone link back in `ContactButton` if needed |
+| 18 | Booking result offers "Open WhatsApp with this request" (prefilled text, person presses send) | Makes WhatsApp useful while staying honest: opening WhatsApp is not a sent message | Yes |

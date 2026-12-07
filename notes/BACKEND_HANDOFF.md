@@ -6,7 +6,7 @@
 | Validation | `src/lib/booking.ts` | Repeat the same rules on the server; never trust the browser. Rate limit and spam protection (CAPTCHA or honeypot). |
 | Doctors and specialties | `src/content/data.ts` | `GET /api/specialties`, `GET /api/doctors`. Fields as in the zod schemas. Real availability if ever shown. |
 | FAQ | `src/content/data.ts` | Static content or CMS. |
-| Contact values | `src/config/contact.ts` | Static config or CMS. |
+| Contact values (WhatsApp, email, hours) | `src/config/contact.ts` | Static config or CMS. WhatsApp Business API only if automatic replies are wanted (needs provider account and keys, server-side). |
 | Notifications to the clinic | none | Email/WhatsApp Business/SMS to staff when a request arrives. Needs provider accounts and API keys, stored server-side only. |
 
 ## Rules and permissions
