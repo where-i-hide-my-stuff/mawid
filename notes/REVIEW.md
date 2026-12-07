@@ -4,12 +4,12 @@
 
 | Check | Result |
 |---|---|
-| axe-core (WCAG 2.0/2.1/2.2 A and AA rules) on 6 routes x 4 themes = 24 pages | 0 violations (`docs/axe-report.json`). axe can mark some contrast checks "incomplete" on animated or overlaid content; contrast was also measured separately (352 checks, 0 failures). |
+| axe-core (WCAG 2.0/2.1/2.2 A and AA rules) on 6 routes x 4 themes = 24 pages | 0 violations (`notes/axe-report.json`). axe can mark some contrast checks "incomplete" on animated or overlaid content; contrast was also measured separately (352 checks, 0 failures). |
 | Keyboard-only booking flow | Pass: error summary receives focus, links jump to the field, steps move focus to the step heading, success screen reachable. Focus is not stolen on first load. |
 | Skip link | Present, first focusable element. |
 | 200% zoom (640px viewport) on every route | No sideways scroll. |
 | Phone 390px, 360px | No sideways scroll. |
-| Worst case: 80-char name, emoji, 190+ char note on 360px | No overflow (`docs/site-shots/worst-case-result.png`). |
+| Worst case: 80-char name, emoji, 190+ char note on 360px | No overflow (`notes/site-shots/worst-case-result.png`). |
 | Reduced motion | Pass (animations collapse). |
 | Doctors filter and empty state | Count announced in a status region; empty state has a way out. |
 | Console errors | 0 across 4 themes. |
