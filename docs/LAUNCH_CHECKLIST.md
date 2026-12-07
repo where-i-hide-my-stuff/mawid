@@ -1,0 +1,11 @@
+# Launch checklist
+- [ ] Real business name, address, hours, phone, WhatsApp, email in `src/config/contact.ts` and copy
+- [ ] Remove "demo" banners and "(demo)" labels only where content is real
+- [ ] Real doctors only with their permission; no invented credentials, reviews or ratings
+- [ ] Backend for requests (see BACKEND_HANDOFF.md), tested end to end; honest confirmation copy
+- [ ] Privacy notice and terms written for your country (health data)
+- [ ] Self-hosted fonts, real logo
+- [ ] Real routes + prerender, sitemap, robots, remove `noindex`
+- [ ] Screen reader and real-phone testing
+- [ ] Custom domain (your decision and cost), HTTPS
+- [ ] Revoke any GitHub token used during the build

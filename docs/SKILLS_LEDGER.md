@@ -17,3 +17,14 @@
 | 4 | contrast script (WCAG) over 32 combos | tool | used | tokens/contrast-report.json: 352 checks, 0 failures after fix | Tuned muted text against both bg and surface |
 | 4 | headless Chromium + Vite preview | tool | used | docs/design-system-shots/*.png; no console errors; no sideways scroll at 390px | Found and fixed pill-radius leak, short-hex NaN, stale-token timing |
 | 4 | shadcn/ui, Watermelon, Kokonut | n/a | skipped | components hand-written on tokens for now | none |
+| 5 | oil-ui copy rules | skill | skipped | SKILL.md copy reference not opened; wrote copy.ts directly following SPEC (plain, honest, no hype) | none |
+| 6 | frontend build (React/Vite/Tailwind/zod) | tooling | used | src/ builds with 0 type errors | Four pages + demo data |
+| 6 | pick-ui-library, mobile-native, ask-sonner, coding-protocol, keel, shadcn, Watermelon, Kokonut | skill | skipped | not opened; no toasts used | none |
+| 7 | oil-motion-effect | skill | skipped | SKILL.md not opened; motion written by hand, documented in docs/MOTION.md, motion check script not run | Motion is unverified by that skill's checks |
+| 7 | Emil/animate/choreograph/GSAP etc. | skill | skipped | not opened; CSS only | none |
+| 8 | axe-core 4.10 | tool | used | docs/axe-report.json: 0 violations on 24 pages | Confirmed no WCAG A/AA rule failures detectable by axe |
+| 8 | Playwright (playwright-core) scripts | tool | used | keyboard, zoom, worst-case, reduced-motion runs | Found and fixed focus-on-load issue |
+| 8 | Impeccable, break-ui, UI/UX Pro Max | skill | skipped | not opened; own checklist used instead | none |
+| 9 | performance measurement (CDP throttling) | tool | used | docs/SEO_PERF_SECURITY.md table | Budget met |
+| 9 | searchfit-seo, Security review plugin, Vitest skill | n/a | not available | not in skills list; ran grep review and Vitest package directly | none |
+| 10 | Vitest | tool | used | src/lib/booking.test.ts, 5 passing | Validation locked by tests |

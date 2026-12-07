@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { useTheme } from '../theme/theme';
-import { ThemeSwitcher } from '../ui/ThemeSwitcher';
 import { ratio } from '../ui/contrast';
 
 const TOKENS: [string, string, string][] = [
@@ -41,11 +40,10 @@ export function DesignSystem() {
   const [err, setErr] = useState(true);
   return (
     <>
-      <ThemeSwitcher />
-      <main id="main" className="wrap">
+      <div className="wrap">
         <section className="block">
           <h1 style={{ fontSize: 'clamp(2.25rem,6vw,4rem)' }}>Mawid design system</h1>
-          <p className="muted">Demo content. Switch mood, base color and light or dark above; every swatch and ratio below updates live.</p>
+          <p className="muted">Demo content. Open “Style” at the top to switch mood, base color and light or dark; every swatch and ratio below updates live.</p>
         </section>
 
         <section className="block" aria-labelledby="colors"><h2 id="colors">Color tokens</h2>
@@ -91,7 +89,7 @@ export function DesignSystem() {
           <div className="empty" style={{ marginBlockStart: 24 }}><h3 style={{ marginBlockStart: 0 }}>No doctors match</h3><p className="muted">Try clearing the filters, or call us and we will help.</p><button className="btn secondary">Clear filters</button></div>
         </section>
         <p className="demo" style={{ paddingBlockEnd: 48 }}>Not built yet in this pass: dialog, drawer, toast, table, select, checkbox, nav. They follow in the next step.</p>
-      </main>
+      </div>
     </>
   );
 }

@@ -4,3 +4,5 @@ docs/explore/** linguist-generated
 tokens/contrast-report.json linguist-generated
 src/styles/tokens.css linguist-generated
 package-lock.json linguist-generated
+docs/axe-report.json linguist-generated
+docs/site-shots/** linguist-documentation
