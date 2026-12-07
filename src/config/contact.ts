@@ -2,7 +2,7 @@
 // Never put a made-up number here. whatsapp: international format, digits only, e.g. '96170123456' (country code, no + or spaces).
 export type ContactConfig = { whatsapp?: string; email?: string; hoursText: string };
 export const CONTACT: ContactConfig = {
-  whatsapp: undefined,
+  whatsapp: '96170769793',
   email: undefined,
   hoursText: 'Demo hours: Monday to Saturday (not real opening times)',
 };
